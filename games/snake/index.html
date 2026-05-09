@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake — Mini Games Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/site.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="game-shell-header">
+      <a class="back-link" href="../../">← Back to hub</a>
+      <h1 class="game-shell-title">Snake</h1>
+      <p class="game-shell-desc">Eat the dots. Each dot adds length and score. Don’t crash.</p>
+    </header>
+
+    <div class="game-panel">
+      <div class="game-controls">
+        <button type="button" class="btn btn-primary" id="btn-start">Start</button>
+        <button type="button" class="btn btn-ghost" id="btn-pause" disabled>Pause</button>
+        <button type="button" class="btn btn-ghost" id="btn-restart">Restart</button>
+        <div class="game-status">Score: <strong id="score">0</strong></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="snake-canvas" class="game-canvas" width="400" height="400" aria-label="Snake game area"></canvas>
+      </div>
+      <p class="game-help">
+        Use <kbd>Arrow keys</kbd> to turn. <kbd>Space</kbd> pauses. On touch devices, use the on-screen pad (if shown) or a keyboard.
+      </p>
+    </div>
+  </div>
+  <script src="snake.js" defer></script>
+</body>
+</html>
